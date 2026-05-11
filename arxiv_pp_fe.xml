@@ -1,0 +1,331 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/F0bbz2/1OS+4EcpgLvavDUz40uA</id>
+  <title>arXiv Query: search_query=abs:"predictive processing" AND abs:"free energy"&amp;id_list=&amp;start=0&amp;max_results=30</title>
+  <updated>2026-04-15T06:08:21Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22predictive+processing%22+AND+abs:%22free+energy%22&amp;start=0&amp;max_results=30&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>30</opensearch:itemsPerPage>
+  <opensearch:totalResults>13</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2510.25053v1</id>
+    <title>Scalable predictive processing framework for multitask caregiving robots</title>
+    <updated>2025-10-29T00:39:09Z</updated>
+    <link href="https://arxiv.org/abs/2510.25053v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.25053v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The rapid aging of societies is intensifying demand for autonomous care robots; however, most existing systems are task-specific and rely on handcrafted preprocessing, limiting their ability to generalize across diverse scenarios. A prevailing theory in cognitive neuroscience proposes that the human brain operates through hierarchical predictive processing, which underlies flexible cognition and behavior by integrating multimodal sensory signals. Inspired by this principle, we introduce a hierarchical multimodal recurrent neural network grounded in predictive processing under the free-energy principle, capable of directly integrating over 30,000-dimensional visuo-proprioceptive inputs without dimensionality reduction. The model was able to learn two representative caregiving tasks, rigid-body repositioning and flexible-towel wiping, without task-specific feature engineering. We demonstrate three key properties: (i) self-organization of hierarchical latent dynamics that regulate task transitions, capture variability in uncertainty, and infer occluded states; (ii) robustness to degraded vision through visuo-proprioceptive integration; and (iii) asymmetric interference in multitask learning, where the more variable wiping task had little influence on repositioning, whereas learning the repositioning task led to a modest reduction in wiping performance, while the model maintained overall robustness. Although the evaluation was limited to simulation, these results establish predictive processing as a universal and scalable computational principle, pointing toward robust, flexible, and autonomous caregiving robots while offering theoretical insight into the human brain's ability to achieve flexible adaptation in uncertain real-world environments.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-29T00:39:09Z</published>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Hayato Idei</name>
+    </author>
+    <author>
+      <name>Tamon Miyake</name>
+    </author>
+    <author>
+      <name>Tetsuya Ogata</name>
+    </author>
+    <author>
+      <name>Yuichi Yamashita</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.18772v1</id>
+    <title>Dissociated Neuronal Cultures as Model Systems for Self-Organized Prediction</title>
+    <updated>2025-01-30T21:52:23Z</updated>
+    <link href="https://arxiv.org/abs/2501.18772v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.18772v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Dissociated neuronal cultures provide a simplified yet effective model system for investigating self-organized prediction and information processing in neural networks. This review consolidates current research demonstrating that these in vitro networks display fundamental computational capabilities, including predictive coding, adaptive learning, goal-directed behavior, and deviance detection. We examine how these cultures develop critical dynamics optimized for information processing, detail the mechanisms underlying learning and memory formation, and explore the relevance of the free energy principle within these systems. Building on these insights, we discuss how findings from dissociated neuronal cultures inform the design of neuromorphic and reservoir computing architectures, with the potential to enhance energy efficiency and adaptive functionality in artificial intelligence. The reduced complexity of neuronal cultures allows for precise manipulation and systematic investigation, bridging theoretical frameworks with practical implementations in bio-inspired computing. Finally, we highlight promising future directions, emphasizing advancements in three-dimensional culture techniques, multi-compartment models, and brain organoids that deepen our understanding of hierarchical and predictive processes in both biological and artificial systems. This review aims to provide a comprehensive overview of how dissociated neuronal cultures contribute to neuroscience and artificial intelligence, ultimately paving the way for biologically inspired computing solutions.</summary>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-30T21:52:23Z</published>
+    <arxiv:comment>39 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.NC"/>
+    <author>
+      <name>Amit Yaron</name>
+    </author>
+    <author>
+      <name>Zhuo Zhang</name>
+    </author>
+    <author>
+      <name>Dai Akita</name>
+    </author>
+    <author>
+      <name>Tomoyo Isoguchi Shiramatsu</name>
+    </author>
+    <author>
+      <name>Zenas Chao</name>
+    </author>
+    <author>
+      <name>Hirokazu Takahashi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.12700v1</id>
+    <title>Getting Wiser from Multiple Data: Probabilistic Updating according to Jeffrey and Pearl</title>
+    <updated>2024-05-21T11:49:07Z</updated>
+    <link href="https://arxiv.org/abs/2405.12700v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.12700v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In probabilistic updating one transforms a prior distribution in the light of given evidence into a posterior distribution, via what is called conditioning, updating, belief revision or inference. This is the essence of learning, as Bayesian updating. It will be illustrated via a physical model involving (adapted) water flows through pipes with different diameters.
+  Bayesian updating makes us wiser, in the sense that the posterior distribution makes the evidence more likely than the prior, since it incorporates the evidence. Things are less clear when one wishes to learn from multiple pieces of evidence / data. It turns out that there are (at least) two forms of updating for this, associated with Jeffrey and Pearl. The difference is not always clearly recognised.
+  This paper provides an introduction and an overview in the setting of discrete probability theory. It starts from an elementary question, involving multiple pieces of evidence, that has been sent to a small group academic specialists. Their answers show considerable differences. This is used as motivation and starting point to introduce the two forms of updating, of Jeffrey and Pearl, for multiple inputs and to elaborate their properties. In the end the account is related to so-called variational free energy (VFE) update in the cognitive theory of predictive processing. It is shown that both Jeffrey and Pearl outperform VFE updating and that VFE updating need not decrease divergence - that is correct errors - as it is supposed to do.</summary>
+    <category term="cs.LO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-21T11:49:07Z</published>
+    <arxiv:primary_category term="cs.LO"/>
+    <author>
+      <name>Bart Jacobs</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2308.00861v1</id>
+    <title>Active Inference in String Diagrams: A Categorical Account of Predictive Processing and Free Energy</title>
+    <updated>2023-08-01T22:17:34Z</updated>
+    <link href="https://arxiv.org/abs/2308.00861v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2308.00861v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a categorical formulation of the cognitive frameworks of Predictive Processing and Active Inference, expressed in terms of string diagrams interpreted in a monoidal category with copying and discarding. This includes diagrammatic accounts of generative models, Bayesian updating, perception, planning, active inference, and free energy. In particular we present a diagrammatic derivation of the formula for active inference via free energy minimisation, and establish a compositionality property for free energy, allowing free energy to be applied at all levels of an agent's generative model. Aside from aiming to provide a helpful graphical language for those familiar with active inference, we conversely hope that this article may provide a concise formulation and introduction to the framework.</summary>
+    <category term="math.CT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="nlin.AO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-08-01T22:17:34Z</published>
+    <arxiv:primary_category term="math.CT"/>
+    <author>
+      <name>Sean Tull</name>
+    </author>
+    <author>
+      <name>Johannes Kleiner</name>
+    </author>
+    <author>
+      <name>Toby St Clere Smithe</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2302.11681v2</id>
+    <title>Energy--Information Trade-off Induces Continuous and Discontinuous Phase Transitions in Lateral Predictive Coding</title>
+    <updated>2024-01-11T02:19:51Z</updated>
+    <link href="https://arxiv.org/abs/2302.11681v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.11681v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Lateral predictive coding is a recurrent neural network which creates energy-efficient internal representations by exploiting statistical regularity in sensory inputs. Here we investigate the trade-off between information robustness and energy in a linear model of lateral predictive coding analytically and by numerical minimization of a free energy. We observe several phase transitions in the synaptic weight matrix, especially a continuous transition which breaks reciprocity and permutation symmetry and builds cyclic dominance and a discontinuous transition with the associated sudden emergence of tight balance between excitatory and inhibitory interactions. The optimal network follows an ideal-gas law in an extended temperature range and saturates the efficiency upper-bound of energy utilization. These results bring theoretical insights on the emergence and evolution of complex internal models in predictive processing systems.</summary>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.dis-nn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-02-22T22:34:23Z</published>
+    <arxiv:comment>6 pages main text, supplementary text combined. This is an extensively revised version, containing new analytical results and numerical results</arxiv:comment>
+    <arxiv:primary_category term="q-bio.NC"/>
+    <arxiv:journal_ref>Science China Physics, Mechanics Astronomy 67, 260511 (2024)</arxiv:journal_ref>
+    <author>
+      <name>Zhen-Ye Huang</name>
+    </author>
+    <author>
+      <name>Ruyi Zhou</name>
+    </author>
+    <author>
+      <name>Miao Huang</name>
+    </author>
+    <author>
+      <name>Hai-Jun Zhou</name>
+    </author>
+    <arxiv:doi>10.1007/s11433-024-2341-2</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11433-024-2341-2" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2112.05577v1</id>
+    <title>Towards autonomous artificial agents with an active self: modeling sense of control in situated action</title>
+    <updated>2021-12-10T14:45:24Z</updated>
+    <link href="https://arxiv.org/abs/2112.05577v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2112.05577v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper we present a computational modeling account of an active self in artificial agents. In particular we focus on how an agent can be equipped with a sense of control and how it arises in autonomous situated action and, in turn, influences action control. We argue that this requires laying out an embodied cognitive model that combines bottom-up processes (sensorimotor learning and fine-grained adaptation of control) with top-down processes (cognitive processes for strategy selection and decision-making). We present such a conceptual computational architecture based on principles of predictive processing and free energy minimization. Using this general model, we describe how a sense of control can form across the levels of a control hierarchy and how this can support action control in an unpredictable environment. We present an implementation of this model as well as first evaluations in a simulated task scenario, in which an autonomous agent has to cope with un-/predictable situations and experiences corresponding sense of control. We explore different model parameter settings that lead to different ways of combining low-level and high-level action control. The results show the importance of appropriately weighting information in situations where the need for low/high-level action control varies and they demonstrate how the sense of control can facilitate this.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-12-10T14:45:24Z</published>
+    <arxiv:comment>27 pages, 6 figures, This is a pre-print of a manuscript that has been accepted for publication at Cognitive Systems Research. Please always cite the peer-reviewed article under https://doi.org/10.1016/j.cogsys.2021.11.005</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Sebastian Kahl</name>
+    </author>
+    <author>
+      <name>Sebastian Wiese</name>
+    </author>
+    <author>
+      <name>Nele Russwinkel</name>
+    </author>
+    <author>
+      <name>Stefan Kopp</name>
+    </author>
+    <arxiv:doi>10.1016/j.cogsys.2021.11.005</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.cogsys.2021.11.005" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2109.04139v1</id>
+    <title>Robot Localization and Navigation through Predictive Processing using LiDAR</title>
+    <updated>2021-09-09T09:58:00Z</updated>
+    <link href="https://arxiv.org/abs/2109.04139v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2109.04139v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Knowing the position of the robot in the world is crucial for navigation. Nowadays, Bayesian filters, such as Kalman and particle-based, are standard approaches in mobile robotics. Recently, end-to-end learning has allowed for scaling-up to high-dimensional inputs and improved generalization. However, there are still limitations to providing reliable laser navigation. Here we show a proof-of-concept of the predictive processing-inspired approach to perception applied for localization and navigation using laser sensors, without the need for odometry. We learn the generative model of the laser through self-supervised learning and perform both online state-estimation and navigation through stochastic gradient descent on the variational free-energy bound. We evaluated the algorithm on a mobile robot (TIAGo Base) with a laser sensor (SICK) in Gazebo. Results showed improved state-estimation performance when comparing to a state-of-the-art particle filter in the absence of odometry. Furthermore, conversely to standard Bayesian estimation approaches our method also enables the robot to navigate when providing the desired goal by inferring the actions that minimize the prediction error.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-09-09T09:58:00Z</published>
+    <arxiv:comment>2nd International Workshop on Active Inference IWAI2021, European Conference on Machine Learning (ECML/PCKDD 2021)</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Daniel Burghardt</name>
+    </author>
+    <author>
+      <name>Pablo Lanillos</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2102.01620v3</id>
+    <title>AlphaCrystal: Contact map based crystal structure prediction using deep learning</title>
+    <updated>2023-06-10T05:27:44Z</updated>
+    <link href="https://arxiv.org/abs/2102.01620v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2102.01620v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Crystal structure prediction is one of the major unsolved problems in materials science. Traditionally, this problem is formulated as a global optimization problem for which global search algorithms are combined with first principle free energy calculations to predict the ground-state crystal structure given only a material composition or a chemical system. These ab initio algorithms usually cannot exploit a large amount of implicit physicochemical rules or geometric constraints (deep knowledge) of atom configurations embodied in a large number of known crystal structures. Inspired by the deep learning enabled breakthrough in protein structure prediction, herein we propose AlphaCrystal, a crystal structure prediction algorithm that combines a deep residual neural network model that learns deep knowledge to guide predicting the atomic contact map of a target crystal material followed by reconstructing its 3D crystal structure using genetic algorithms. Based on the experiments of a selected set of benchmark crystal materials, we show that our AlphaCrystal algorithm can predict structures close to the ground truth structures. It can also speed up the crystal structure prediction process by predicting and exploiting the predicted contact map so that it has the potential to handle relatively large systems. We believe that our deep learning based ab initio crystal structure prediction method that learns from existing material structures can be used to scale up current crystal structure prediction practice. To our knowledge, AlphaCrystal is the first neural network based algorithm for crystal structure contact map prediction and the first method for directly reconstructing crystal structures from materials composition, which can be further optimized by DFT calculations.</summary>
+    <category term="cond-mat.mtrl-sci" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-02-02T17:23:14Z</published>
+    <arxiv:comment>13 pages; 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cond-mat.mtrl-sci"/>
+    <author>
+      <name>Jianjun Hu</name>
+    </author>
+    <author>
+      <name>Yong Zhao</name>
+    </author>
+    <author>
+      <name>Qin Li</name>
+    </author>
+    <author>
+      <name>Yuqi Song</name>
+    </author>
+    <author>
+      <name>Rongzhi Dong</name>
+    </author>
+    <author>
+      <name>Wenhui Yang</name>
+    </author>
+    <author>
+      <name>Edirisuriya MD Siriwardane</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2101.06611v2</id>
+    <title>Predictive Processing in Cognitive Robotics: a Review</title>
+    <updated>2021-01-22T07:26:22Z</updated>
+    <link href="https://arxiv.org/abs/2101.06611v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2101.06611v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Predictive processing has become an influential framework in cognitive sciences. This framework turns the traditional view of perception upside down, claiming that the main flow of information processing is realized in a top-down hierarchical manner. Furthermore, it aims at unifying perception, cognition, and action as a single inferential process. However, in the related literature, the predictive processing framework and its associated schemes such as predictive coding, active inference, perceptual inference, free-energy principle, tend to be used interchangeably.
+  In the field of cognitive robotics there is no clear-cut distinction on which schemes have been implemented and under which assumptions. In this paper, working definitions are set with the main aim of analyzing the state of the art in cognitive robotics research working under the predictive processing framework as well as some related non-robotic models.
+  The analysis suggests that, first, both research in cognitive robotics implementations and non-robotic models needs to be extended to the study of how multiple exteroceptive modalities can be integrated into prediction error minimization schemes. Second, a relevant distinction found here is that cognitive robotics implementations tend to emphasize the learning of a generative model, while in non-robotics models it is almost absent. Third, despite the relevance for active inference, few cognitive robotics implementations examine the issues around control and whether it should result from the substitution of inverse models with proprioceptive predictions.
+  Finally, limited attention has been placed on precision weighting and the tracking of prediction error dynamics. These mechanisms should help to explore more complex behaviors and tasks in cognitive robotics research under the predictive processing framework.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-01-17T07:22:42Z</published>
+    <arxiv:comment>Accepted for publication in MIT Press journal on Neural Computation</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Alejandra Ciria</name>
+    </author>
+    <author>
+      <name>Guido Schillaci</name>
+    </author>
+    <author>
+      <name>Giovanni Pezzulo</name>
+    </author>
+    <author>
+      <name>Verena V. Hafner</name>
+    </author>
+    <author>
+      <name>Bruno Lara</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2006.11495v2</id>
+    <title>Predictions in the eye of the beholder: an active inference account of Watt governors</title>
+    <updated>2020-06-26T03:02:44Z</updated>
+    <link href="https://arxiv.org/abs/2006.11495v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2006.11495v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Active inference introduces a theory describing action-perception loops via the minimisation of variational (and expected) free energy or, under simplifying assumptions, (weighted) prediction error. Recently, active inference has been proposed as part of a new and unifying framework in the cognitive sciences: predictive processing. Predictive processing is often associated with traditional computational theories of the mind, strongly relying on internal representations presented in the form of generative models thought to explain different functions of living and cognitive systems. In this work, we introduce an active inference formulation of the Watt centrifugal governor, a system often portrayed as the canonical "anti-representational" metaphor for cognition. We identify a generative model of a steam engine for the governor, and derive a set of equations describing "perception" and "action" processes as a form of prediction error minimisation. In doing so, we firstly challenge the idea of generative models as explicit internal representations for cognitive systems, suggesting that such models serve only as implicit descriptions for an observer. Secondly, we consider current proposals of predictive processing as a theory of cognition, focusing on some of its potential shortcomings and in particular on the idea that virtually any system admits a description in terms of prediction error minimisation, suggesting that this theory may offer limited explanatory power for cognitive systems. Finally, as a silver lining we emphasise the instrumental role this framework can nonetheless play as a mathematical tool for modelling cognitive architectures interpreted in terms of Bayesian (active) inference.</summary>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-06-20T04:55:39Z</published>
+    <arxiv:comment>Accepted at ALife 2020</arxiv:comment>
+    <arxiv:primary_category term="q-bio.NC"/>
+    <author>
+      <name>Manuel Baltieri</name>
+    </author>
+    <author>
+      <name>Christopher L. Buckley</name>
+    </author>
+    <author>
+      <name>Jelle Bruineberg</name>
+    </author>
+    <arxiv:doi>10.1162/isal_a_00288</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1162/isal_a_00288" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1904.12937v1</id>
+    <title>Generative models as parsimonious descriptions of sensorimotor loops</title>
+    <updated>2019-04-29T20:27:38Z</updated>
+    <link href="https://arxiv.org/abs/1904.12937v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1904.12937v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Bayesian brain hypothesis, predictive processing and variational free energy minimisation are typically used to describe perceptual processes based on accurate generative models of the world. However, generative models need not be veridical representations of the environment. We suggest that they can (and should) be used to describe sensorimotor relationships relevant for behaviour rather than precise accounts of the world.</summary>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-04-29T20:27:38Z</published>
+    <arxiv:comment>Commentary on Brette (2019) https://doi.org/10.1017/S0140525X19000049</arxiv:comment>
+    <arxiv:primary_category term="q-bio.NC"/>
+    <arxiv:journal_ref>Behav Brain Sci 42 (2019) e218</arxiv:journal_ref>
+    <author>
+      <name>Manuel Baltieri</name>
+    </author>
+    <author>
+      <name>Christopher L. Buckley</name>
+    </author>
+    <arxiv:doi>10.1017/S0140525X19001353</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1017/S0140525X19001353" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1810.09879v2</id>
+    <title>A predictive processing model of perception and action for self-other distinction</title>
+    <updated>2018-10-24T11:44:00Z</updated>
+    <link href="https://arxiv.org/abs/1810.09879v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1810.09879v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>During interaction with others, we perceive and produce social actions in close temporal distance or even simultaneously. It has been argued that the motor system is involved in perception and action, playing a fundamental role in the handling of actions produced by oneself and by others. But how does it distinguish in this processing between self and other, thus contributing to self-other distinction? In this paper we propose a hierarchical model of sensorimotor coordination based on principles of perception-action coupling and predictive processing in which self-other distinction arises during action and perception. For this we draw on mechanisms assumed for the integration of cues for a sense of agency, i.e., the sense that an action is self-generated. We report results from simulations of different scenarios, showing that the model is not only able to minimize free energy during perception and action, but also showing that the model can correctly attribute sense of agency to own actions.</summary>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-10-23T14:27:30Z</published>
+    <arxiv:comment>Main text including supplementary materials. This manuscript ist currently under review at Frontiers in Psychology Cognitive Science</arxiv:comment>
+    <arxiv:primary_category term="q-bio.NC"/>
+    <author>
+      <name>Sebastian Kahl</name>
+    </author>
+    <author>
+      <name>Stefan Kopp</name>
+    </author>
+    <arxiv:doi>10.3389/fpsyg.2018.02421</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3389/fpsyg.2018.02421" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1805.03104v2</id>
+    <title>Adaptive robot body learning and estimation through predictive coding</title>
+    <updated>2018-07-27T12:26:10Z</updated>
+    <link href="https://arxiv.org/abs/1805.03104v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1805.03104v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The predictive functions that permit humans to infer their body state by sensorimotor integration are critical to perform safe interaction in complex environments. These functions are adaptive and robust to non-linear actuators and noisy sensory information. This paper introduces a computational perceptual model based on predictive processing that enables any multisensory robot to learn, infer and update its body configuration when using arbitrary sensors with Gaussian additive noise. The proposed method integrates different sources of information (tactile, visual and proprioceptive) to drive the robot belief to its current body configuration. The motivation is to enable robots with the embodied perception needed for self-calibration and safe physical human-robot interaction.
+  We formulate body learning as obtaining the forward model that encodes the sensor values depending on the body variables, and we solve it by Gaussian process regression. We model body estimation as minimizing the discrepancy between the robot body configuration belief and the observed posterior. We minimize the variational free energy using the sensory prediction errors (sensed vs expected).
+  In order to evaluate the model we test it on a real multisensory robotic arm. We show how different sensor modalities contributions, included as additive errors, improve the refinement of the body estimation and how the system adapts itself to provide the most plausible solution even when injecting strong sensory visuo-tactile perturbations. We further analyse the reliability of the model when different sensor modalities are disabled. This provides grounded evidence about the correctness of the perceptual model and shows how the robot estimates and adjusts its body configuration just by means of sensory information.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-05-08T15:26:22Z</published>
+    <arxiv:comment>Accepted for IEEE International Conference on Intelligent Robots and Systems (IROS 2018)</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <arxiv:journal_ref>2018 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (pp. 4083-4090). IEEE</arxiv:journal_ref>
+    <author>
+      <name>Pablo Lanillos</name>
+    </author>
+    <author>
+      <name>Gordon Cheng</name>
+    </author>
+    <arxiv:doi>10.1109/IROS.2018.8593684</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/IROS.2018.8593684" title="doi"/>
+  </entry>
+</feed>

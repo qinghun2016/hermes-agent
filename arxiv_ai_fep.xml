@@ -1,0 +1,713 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/mwh2e62IadR5roTg4GU66rsNL+c</id>
+  <title>arXiv Query: search_query=abs:"active inference" AND abs:"free energy principle"&amp;id_list=&amp;start=0&amp;max_results=30</title>
+  <updated>2026-04-15T06:08:45Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22active+inference%22+AND+abs:%22free+energy+principle%22&amp;start=0&amp;max_results=30&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>30</opensearch:itemsPerPage>
+  <opensearch:totalResults>62</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2604.09673v1</id>
+    <title>Active Inference with a Self-Prior in the Mirror-Mark Task</title>
+    <updated>2026-04-02T08:15:03Z</updated>
+    <link href="https://arxiv.org/abs/2604.09673v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.09673v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The mirror self-recognition test evaluates whether a subject touches a mark on its own body that is visible only in a mirror, and is widely used as an indicator of self-awareness. In this study, we present a computational model in which this behavior emerges spontaneously through a single mechanism, the self-prior, without any external reward. The self-prior, implemented with a Transformer, learns the density of familiar multisensory experiences; when a novel mark appears, the discrepancy from this learned distribution drives mark-directed behavior through active inference. A simulated infant, relying solely on vision and proprioception without tactile input, discovered a sticker placed on its own face in the mirror and removed it in approximately 70% of cases without any explicit instruction. Expected free energy decreased significantly after sticker removal, confirming that the self-prior operates as an internal criterion for distinguishing self from non-self. Cross-modal sampling further demonstrated that the self-prior captures visual--proprioceptive associations, functioning as a probabilistic body schema. These results provide a concise computational account of the key behavior observed in the mirror test and suggest that the free energy principle can serve as a unifying hypothesis for investigating the developmental origins of self-awareness. Code is available at: https://github.com/kim135797531/self-prior-mirror</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-02T08:15:03Z</published>
+    <arxiv:comment>7 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Dongmin Kim</name>
+    </author>
+    <author>
+      <name>Hoshinori Kanazawa</name>
+    </author>
+    <author>
+      <name>Yasuo Kuniyoshi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.20927v1</id>
+    <title>Active Inference for Physical AI Agents -- An Engineering Perspective</title>
+    <updated>2026-03-21T20:06:30Z</updated>
+    <link href="https://arxiv.org/abs/2603.20927v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.20927v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Physical AI agents, such as robots and other embodied systems operating under tight and fluctuating resource constraints, remain far less capable than biological agents in open-ended real-world environments. This paper argues that Active Inference (AIF), grounded in the Free Energy Principle, offers a principled foundation for closing that gap. We develop this argument from first principles, following a chain from probability theory through Bayesian machine learning and variational inference to active inference and reactive message passing. From the FEP perspective, systems that maintain their structural and functional integrity over time can, under suitable assumptions, be described as minimizing variational free energy (VFE), and AIF operationalizes this by unifying perception, learning, planning, and control within a single computational objective. We show that VFE minimization is naturally realized by reactive message passing on factor graphs, where inference emerges from local, parallel computations. This realization is well matched to the constraints of physical operation, including hard deadlines, asynchronous data, fluctuating power budgets, and changing environments. Because reactive message passing is event-driven, interruptible, and locally adaptable, performance degrades gracefully under reduced resources while model structure can adjust online. We further show that, under suitable coupling and coarse-graining conditions, coupled AIF agents can be described as higher-level AIF agents, yielding a homogeneous architecture based on the same message-passing primitive across scales. Our contribution is not empirical benchmarking, but a clear theoretical and architectural case for the engineering community.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-21T20:06:30Z</published>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Bert de Vries</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.23681v1</id>
+    <title>ODAR: Principled Adaptive Routing for LLM Reasoning via Active Inference</title>
+    <updated>2026-02-27T05:22:01Z</updated>
+    <link href="https://arxiv.org/abs/2602.23681v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.23681v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The paradigm of large language model (LLM) reasoning is shifting from parameter scaling to test-time compute scaling, yet many existing approaches still rely on uniform brute-force sampling (for example, fixed best-of-N or self-consistency) that is costly, hard to attribute, and can trigger overthinking with diminishing returns. We propose ODAR-Expert, an adaptive routing framework that optimizes the accuracy-efficiency trade-off via principled resource allocation. ODAR uses a difficulty estimator grounded in amortized active inference to dynamically route queries between a heuristic Fast Agent and a deliberative Slow Agent. We further introduce a free-energy-principled, risk-sensitive fusion mechanism that selects answers by minimizing a variational free energy objective, balancing log-likelihood with epistemic uncertainty (varentropy) as a principled alternative to ad hoc voting over heterogeneous candidates. Extensive evaluation across 23 benchmarks shows strong and consistent gains, including 98.2% accuracy on MATH and 54.8% on Humanity's Last Exam (HLE), while improving the compute-accuracy frontier under compute-matched settings. We also validate reproducibility on a fully open-source stack (Llama 4 + DeepSeek), where ODAR surpasses homogeneous sampling strategies while reducing computational costs by 82%. Overall, our results suggest that thinking-optimal scaling requires adaptive resource allocation with free-energy-based decision-making rather than simply increasing test-time compute.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-27T05:22:01Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Siyuan Ma</name>
+    </author>
+    <author>
+      <name>Bo Gao</name>
+    </author>
+    <author>
+      <name>Xiaojun Jia</name>
+    </author>
+    <author>
+      <name>Simeng Qin</name>
+    </author>
+    <author>
+      <name>Tianlin Li</name>
+    </author>
+    <author>
+      <name>Ke Ma</name>
+    </author>
+    <author>
+      <name>Xiaoshuang Jia</name>
+    </author>
+    <author>
+      <name>Wenqi Ren</name>
+    </author>
+    <author>
+      <name>Yang Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.15381v1</id>
+    <title>Gaussian Process Dual MPC using Active Inference: An Autonomous Vehicle Usecase</title>
+    <updated>2025-12-17T12:33:46Z</updated>
+    <link href="https://arxiv.org/abs/2512.15381v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.15381v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Designing controllers under uncertainty requires balancing the need to explore system dynamics with the requirement to maintain reliable control performance. Dual control addresses this challenge by selecting actions that both regulate the system and actively gather informative data. This paper investigates the use of the Active Inference framework, grounded in the Free Energy Principle, for developing a dual model-predictive controller (MPC). To identify and quantify uncertainty, we introduce an online sparse semi-parametric Gaussian Process model that combines the flexibility of nonparametric with the efficiency of parametric learning for real-time updates. By applying the expected free energy functional to this adaptive probabilistic model, we derive an MPC objective that incorporates an information-theoretic term, which captures uncertainty arising from both the learned model and measurement noise. This formulation leads to a stochastic optimal control problem for dual controller design, which is solved using a novel dynamic-programming-based method. Simulation results on a vehicle use case demonstrate that the proposed algorithm enhances autonomous driving control performance across different settings and scenarios.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-17T12:33:46Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Mohammad Mahmoudi Filabadi</name>
+    </author>
+    <author>
+      <name>Guillaume Crevecoeur</name>
+    </author>
+    <author>
+      <name>Tom Lefebvre</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.04404v1</id>
+    <title>Bridging Probabilistic Inference and Behavior Trees: An Interactive Framework for Adaptive Multi-Robot Cooperation</title>
+    <updated>2025-12-04T03:08:55Z</updated>
+    <link href="https://arxiv.org/abs/2512.04404v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.04404v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper proposes an Interactive Inference Behavior Tree (IIBT) framework that integrates behavior trees (BTs) with active inference under the free energy principle for distributed multi-robot decision-making. The proposed IIBT node extends conventional BTs with probabilistic reasoning, enabling online joint planning and execution across multiple robots. It remains fully compatible with standard BT architectures, allowing seamless integration into existing multi-robot control systems. Within this framework, multi-robot cooperation is formulated as a free-energy minimization process, where each robot dynamically updates its preference matrix based on perceptual inputs and peer intentions, thereby achieving adaptive coordination in partially observable and dynamic environments. The proposed approach is validated through both simulation and real-world experiments, including a multi-robot maze navigation and a collaborative manipulation task, compared against traditional BTs(https://youtu.be/KX_oT3IDTf4). Experimental results demonstrate that the IIBT framework reduces BT node complexity by over 70%, while maintaining robust, interpretable, and adaptive cooperative behavior under environmental uncertainty.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-04T03:08:55Z</published>
+    <arxiv:comment>34 pages, is submitted RAS Journal</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Chaoran Wang</name>
+    </author>
+    <author>
+      <name>Jingyuan Sun</name>
+    </author>
+    <author>
+      <name>Yanhui Zhang</name>
+    </author>
+    <author>
+      <name>Changju Wu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.20321v3</id>
+    <title>Active Inference in Discrete State Spaces from First Principles</title>
+    <updated>2026-01-18T16:15:22Z</updated>
+    <link href="https://arxiv.org/abs/2511.20321v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.20321v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We seek to clarify the concept of active inference by disentangling it from the Free Energy Principle. We show how the optimizations that need to be carried out in order to implement active inference in discrete state spaces can be formulated as constrained divergence minimization problems which can be solved by standard mean field methods that do not appeal to the idea of expected free energy. When it is used to model perception, the perception/action divergence criterion that we propose coincides with variational free energy. When it is used to model action, it differs from an expected free energy functional by an entropy regularizer.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-25T13:54:10Z</published>
+    <arxiv:comment>57 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Patrick Kenny</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.07202v2</id>
+    <title>Resilient by Design -- Active Inference for Distributed Continuum Intelligence</title>
+    <updated>2025-11-18T10:23:07Z</updated>
+    <link href="https://arxiv.org/abs/2511.07202v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.07202v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Failures are the norm in highly complex and heterogeneous devices spanning the distributed computing continuum (DCC), from resource-constrained IoT and edge nodes to high-performance computing systems. Ensuring reliability and global consistency across these layers remains a major challenge, especially for AI-driven workloads requiring real-time, adaptive coordination. This work-in-progress paper introduces a Probabilistic Active Inference Resilience Agent (PAIR-Agent) to achieve resilience in DCC systems. PAIR-Agent performs three core operations: (i) constructing a causal fault graph from device logs, (ii) identifying faults while managing certainties and uncertainties using Markov blankets and the free energy principle, and (iii) autonomously healing issues through active inference. Through continuous monitoring and adaptive reconfiguration, the agent maintains service continuity and stability under diverse failure conditions. Theoretical validations confirm the reliability and effectiveness of the proposed framework.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-10T15:30:44Z</published>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Praveen Kumar Donta</name>
+    </author>
+    <author>
+      <name>Alfreds Lapkovskis</name>
+    </author>
+    <author>
+      <name>Enzo Mingozzi</name>
+    </author>
+    <author>
+      <name>Schahram Dustdar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.23258v1</id>
+    <title>Deep Active Inference with Diffusion Policy and Multiple Timescale World Model for Real-World Exploration and Navigation</title>
+    <updated>2025-10-27T12:21:33Z</updated>
+    <link href="https://arxiv.org/abs/2510.23258v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.23258v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Autonomous robotic navigation in real-world environments requires exploration to acquire environmental information as well as goal-directed navigation in order to reach specified targets. Active inference (AIF) based on the free-energy principle provides a unified framework for these behaviors by minimizing the expected free energy (EFE), thereby combining epistemic and extrinsic values. To realize this practically, we propose a deep AIF framework that integrates a diffusion policy as the policy model and a multiple timescale recurrent state-space model (MTRSSM) as the world model. The diffusion policy generates diverse candidate actions while the MTRSSM predicts their long-horizon consequences through latent imagination, enabling action selection that minimizes EFE. Real-world navigation experiments demonstrated that our framework achieved higher success rates and fewer collisions compared with the baselines, particularly in exploration-demanding scenarios. These results highlight how AIF based on EFE minimization can unify exploration and goal-directed navigation in real-world robotic settings.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-27T12:21:33Z</published>
+    <arxiv:comment>Preprint version</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Riko Yokozawa</name>
+    </author>
+    <author>
+      <name>Kentaro Fujii</name>
+    </author>
+    <author>
+      <name>Yuta Nomura</name>
+    </author>
+    <author>
+      <name>Shingo Murata</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.21554v1</id>
+    <title>Finding Similar Objects and Active Inference for Surprise in Numenta Neocortex Model</title>
+    <updated>2025-06-11T05:45:18Z</updated>
+    <link href="https://arxiv.org/abs/2506.21554v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.21554v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Jeff Hawkins and his colleagues in Numenta have proposed the thousand-brains system. This is a model of the structure and operation of the neocortex and is under investigation as a new form of artificial intelligence. In their study, learning and inference algorithms running on the system are proposed, where the prediction is an important function. The author believes that one of the most important capabilities of the neocortex in addition to prediction is the ability to make association, that is, to find the relationships between objects. Similarity is an important example of such relationships. In our study, algorithms that run on the thousand-brains system to find similarities are proposed. Although the setting for these algorithms is restricted, the author believes that the case it covers is fundamental. Karl Friston and his colleagues have studied the free-energy principle that explains how the brain actively infers the cause of a Shannon surprise. In our study, an algorithm is proposed for the thousand-brains system to make this inference. The problem of inferring what is being observed from the sensory data is a type of inverse problem, and the inference algorithms of the thousand-brains system and free-energy principle solve this problem in a Bayesian manner. Our inference algorithms can also be interpreted as Bayesian or non-Bayesian updating processes.</summary>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-11T05:45:18Z</published>
+    <arxiv:primary_category term="q-bio.NC"/>
+    <author>
+      <name>Hajime Kawakami</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.05794v5</id>
+    <title>Markov Blanket Density and Free Energy Minimization</title>
+    <updated>2025-08-08T20:22:54Z</updated>
+    <link href="https://arxiv.org/abs/2506.05794v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.05794v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents a continuous, information-theoretic extension of the Free Energy Principle through the concept of Markov blanket density, i.e., a scalar field that quantifies the degree of conditional independence between internal and external states at each point in space (ranging from 0 for full coupling to 1 for full separation). It demonstrates that active inference dynamics, including the minimization of variational and expected free energy, naturally emerge from spatial gradients in this density, making Markov blanket density a necessary foundation for the Free Energy Principle. These ideas are developed through a mathematically framework that links density gradients to precise and testable dynamics, offering a foundation for novel predictions and simulation paradigms.</summary>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-06T06:39:46Z</published>
+    <arxiv:primary_category term="q-bio.NC"/>
+    <author>
+      <name>Luca M. Possati</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.22749v1</id>
+    <title>Self-orthogonalizing attractor neural networks emerging from the free energy principle</title>
+    <updated>2025-05-28T18:10:03Z</updated>
+    <link href="https://arxiv.org/abs/2505.22749v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.22749v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Attractor dynamics are a hallmark of many complex systems, including the brain. Understanding how such self-organizing dynamics emerge from first principles is crucial for advancing our understanding of neuronal computations and the design of artificial intelligence systems. Here we formalize how attractor networks emerge from the free energy principle applied to a universal partitioning of random dynamical systems. Our approach obviates the need for explicitly imposed learning and inference rules and identifies emergent, but efficient and biologically plausible inference and learning dynamics for such self-organizing systems. These result in a collective, multi-level Bayesian active inference process. Attractors on the free energy landscape encode prior beliefs; inference integrates sensory data into posterior beliefs; and learning fine-tunes couplings to minimize long-term surprise. Analytically and via simulations, we establish that the proposed networks favor approximately orthogonalized attractor representations, a consequence of simultaneously optimizing predictive accuracy and model complexity. These attractors efficiently span the input subspace, enhancing generalization and the mutual information between hidden causes and observable effects. Furthermore, while random data presentation leads to symmetric and sparse couplings, sequential data fosters asymmetric couplings and non-equilibrium steady-state dynamics, offering a natural extension to conventional Boltzmann Machines. Our findings offer a unifying theory of self-organizing attractor networks, providing novel insights for AI and neuroscience.</summary>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-28T18:10:03Z</published>
+    <arxiv:comment>22 pages main text, 5 pages appendix, 6 figures; interactive manuscript available at: https://pni-lab.github.io/fep-attractor-network Associated GitHub repository: https://github.com/pni-lab/fep-attractor-network</arxiv:comment>
+    <arxiv:primary_category term="q-bio.NC"/>
+    <author>
+      <name>Tamas Spisak</name>
+    </author>
+    <author>
+      <name>Karl Friston</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.00035v2</id>
+    <title>Evaluation of "As-Intended" Vehicle Dynamics using the Active Inference Framework</title>
+    <updated>2025-08-29T06:17:38Z</updated>
+    <link href="https://arxiv.org/abs/2506.00035v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.00035v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We constructed a computational model of the driver's brain for steering tasks using the active inference framework, grounded in the free energy principle - a theory from computational neuroscience. This model enables quantitative estimation of how accurately the brain learns vehicle dynamics and performs appropriate steering, using a measure called variational free energy. Through driving simulator experiments, we observed strong correlations between variational free energy and both expert drivers' subjective "as-intended" scores and general participants' objective control performance. These results suggest that variational free energy provides a promising quantitative metric for evaluating whether a vehicle behaves "as-intended."</summary>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-27T06:41:29Z</published>
+    <arxiv:comment>13 pages, 11 figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.NC"/>
+    <author>
+      <name>Kazuharu Kidera</name>
+    </author>
+    <author>
+      <name>Takuma Miyaguchi</name>
+    </author>
+    <author>
+      <name>Hideyoshi Yanagisawa</name>
+    </author>
+    <arxiv:doi>10.1007/978-3-032-16955-6_15</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-032-16955-6_15" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.14898v4</id>
+    <title>Expected Free Energy-based Planning as Variational Inference</title>
+    <updated>2025-10-07T10:48:23Z</updated>
+    <link href="https://arxiv.org/abs/2504.14898v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.14898v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We address the problem of planning under uncertainty, where an agent must choose actions that not only achieve desired outcomes but also reduce uncertainty. Traditional methods often treat exploration and exploitation as separate objectives, lacking a unified inferential foundation. Active inference, grounded in the Free Energy Principle, provides such a foundation by minimizing Expected Free Energy (EFE), a cost function that combines utility with epistemic drives, such as ambiguity resolution and novelty seeking. However, the computational burden of EFE minimization had remained a significant obstacle to its scalability. In this paper, we show that EFE-based planning arises naturally from minimizing a variational free energy functional on a generative model augmented with preference and epistemic priors. This result reinforces theoretical consistency with the Free Energy Principle by casting planning under uncertainty itself as a form of variational inference. Our formulation yields policies that jointly support goal achievement and information gain, while incorporating a complexity term that accounts for bounded computational resources. This unifying framework connects and extends existing methods, enabling scalable, resource-aware implementations of active inference agents.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-21T07:09:05Z</published>
+    <arxiv:comment>18 pages</arxiv:comment>
+    <arxiv:primary_category term="stat.ML"/>
+    <author>
+      <name>Bert de Vries</name>
+    </author>
+    <author>
+      <name>Wouter Nuijten</name>
+    </author>
+    <author>
+      <name>Thijs van de Laar</name>
+    </author>
+    <author>
+      <name>Wouter Kouw</name>
+    </author>
+    <author>
+      <name>Sepideh Adamiat</name>
+    </author>
+    <author>
+      <name>Tim Nisslbeck</name>
+    </author>
+    <author>
+      <name>Mykola Lukashchuk</name>
+    </author>
+    <author>
+      <name>Hoang Minh Huu Nguyen</name>
+    </author>
+    <author>
+      <name>Marco Hidalgo Araya</name>
+    </author>
+    <author>
+      <name>Raphael Tresor</name>
+    </author>
+    <author>
+      <name>Thijs Jenneskens</name>
+    </author>
+    <author>
+      <name>Ivana Nikoloska</name>
+    </author>
+    <author>
+      <name>Raaja Ganapathy Subramanian</name>
+    </author>
+    <author>
+      <name>Bart van Erp</name>
+    </author>
+    <author>
+      <name>Dmitry Bagaev</name>
+    </author>
+    <author>
+      <name>Albert Podusenko</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.11075v2</id>
+    <title>Emergence of Goal-Directed Behaviors via Active Inference with Self-Prior</title>
+    <updated>2025-11-11T09:08:01Z</updated>
+    <link href="https://arxiv.org/abs/2504.11075v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.11075v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Infants often exhibit goal-directed behaviors, such as reaching for a sensory stimulus, even when no external reward criterion is provided. These intrinsically motivated behaviors facilitate spontaneous exploration and learning of the body and environment during early developmental stages. Although computational modeling can offer insight into the mechanisms underlying such behaviors, many existing studies on intrinsic motivation focus primarily on how exploration contributes to acquiring external rewards. In this paper, we propose a novel density model for an agent's own multimodal sensory experiences, called the "self-prior," and investigate whether it can autonomously induce goal-directed behavior. Integrated within an active inference framework based on the free energy principle, the self-prior generates behavioral references purely from an intrinsic process that minimizes mismatches between average past sensory experiences and current observations. This mechanism is also analogous to the acquisition and utilization of a body schema through continuous interaction with the environment. We examine this approach in a simulated environment and confirm that the agent spontaneously reaches toward a tactile stimulus. Our study implements intrinsically motivated behavior shaped by the agent's own sensory experiences, demonstrating the spontaneous emergence of intentional behavior during early development.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-15T11:16:27Z</published>
+    <arxiv:comment>23 pages, 8 figures, Code is available at https://github.com/kim135797531/self-prior</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Dongmin Kim</name>
+    </author>
+    <author>
+      <name>Hoshinori Kanazawa</name>
+    </author>
+    <author>
+      <name>Naoto Yoshida</name>
+    </author>
+    <author>
+      <name>Yasuo Kuniyoshi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.18161v1</id>
+    <title>Active Inference for Energy Control and Planning in Smart Buildings and Communities</title>
+    <updated>2025-03-23T18:03:01Z</updated>
+    <link href="https://arxiv.org/abs/2503.18161v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.18161v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Active Inference (AIF) is emerging as a powerful framework for decision-making under uncertainty, yet its potential in engineering applications remains largely unexplored. In this work, we propose a novel dual-layer AIF architecture that addresses both building-level and community-level energy management. By leveraging the free energy principle, each layer adapts to evolving conditions and handles partial observability without extensive sensor information and respecting data privacy. We validate the continuous AIF model against both a perfect optimization baseline and a reinforcement learning-based approach. We also test the community AIF framework under extreme pricing scenarios. The results highlight the model's robustness in handling abrupt changes. This study is the first to show how a distributed AIF works in engineering. It also highlights new opportunities for privacy-preserving and uncertainty-aware control strategies in engineering applications.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-23T18:03:01Z</published>
+    <arxiv:comment>Submitted to IEEE CASE 2025 (IEEE 21st International Conference on Automation Science and Engineering)</arxiv:comment>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Seyyed Danial Nazemi</name>
+    </author>
+    <author>
+      <name>Mohsen A. Jafari</name>
+    </author>
+    <author>
+      <name>Andrea Matta</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.21796v1</id>
+    <title>Meta-Representational Predictive Coding: Biomimetic Self-Supervised Learning</title>
+    <updated>2025-03-22T22:13:14Z</updated>
+    <link href="https://arxiv.org/abs/2503.21796v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.21796v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Self-supervised learning has become an increasingly important paradigm in the domain of machine intelligence. Furthermore, evidence for self-supervised adaptation, such as contrastive formulations, has emerged in recent computational neuroscience and brain-inspired research. Nevertheless, current work on self-supervised learning relies on biologically implausible credit assignment -- in the form of backpropagation of errors -- and feedforward inference, typically a forward-locked pass. Predictive coding, in its mechanistic form, offers a biologically plausible means to sidestep these backprop-specific limitations. However, unsupervised predictive coding rests on learning a generative model of raw pixel input (akin to ``generative AI'' approaches), which entails predicting a potentially high dimensional input; on the other hand, supervised predictive coding, which learns a mapping between inputs to target labels, requires human annotation, and thus incurs the drawbacks of supervised learning. In this work, we present a scheme for self-supervised learning within a neurobiologically plausible framework that appeals to the free energy principle, constructing a new form of predictive coding that we call meta-representational predictive coding (MPC). MPC sidesteps the need for learning a generative model of sensory input (e.g., pixel-level features) by learning to predict representations of sensory input across parallel streams, resulting in an encoder-only learning and inference scheme. This formulation rests on active inference (in the form of sensory glimpsing) to drive the learning of representations, i.e., the representational dynamics are driven by sequences of decisions made by the model to sample informative portions of its sensorium.</summary>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-22T22:13:14Z</published>
+    <arxiv:primary_category term="cs.NE"/>
+    <author>
+      <name>Alexander Ororbia</name>
+    </author>
+    <author>
+      <name>Karl Friston</name>
+    </author>
+    <author>
+      <name>Rajesh P. N. Rao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.15105v1</id>
+    <title>A New Approach for Knowledge Generation Using Active Inference</title>
+    <updated>2025-01-25T07:06:33Z</updated>
+    <link href="https://arxiv.org/abs/2501.15105v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.15105v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>There are various models proposed on how knowledge is generated in the human brain including the semantic networks model. Although this model has been widely studied and even computational models are presented, but, due to various limits and inefficiencies in the generation of different types of knowledge, its application is limited to semantic knowledge because of has been formed according to semantic memory and declarative knowledge and has many limits in explaining various procedural and conditional knowledge. Given the importance of providing an appropriate model for knowledge generation, especially in the areas of improving human cognitive functions or building intelligent machines, improving existing models in knowledge generation or providing more comprehensive models is of great importance. In the current study, based on the free energy principle of the brain, is the researchers proposed a model for generating three types of declarative, procedural, and conditional knowledge. While explaining different types of knowledge, this model is capable to compute and generate concepts from stimuli based on probabilistic mathematics and the action-perception process (active inference). The proposed model is unsupervised learning that can update itself using a combination of different stimuli as a generative model can generate new concepts of unsupervised received stimuli. In this model, the active inference process is used in the generation of procedural and conditional knowledge and the perception process is used to generate declarative knowledge.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-25T07:06:33Z</published>
+    <arxiv:comment>19 pages, 8 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Jamshid Ghasimi</name>
+    </author>
+    <author>
+      <name>Nazanin Movarraei</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.13083v1</id>
+    <title>Boosting MCTS with Free Energy Minimization</title>
+    <updated>2025-01-22T18:45:15Z</updated>
+    <link href="https://arxiv.org/abs/2501.13083v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.13083v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Active Inference, grounded in the Free Energy Principle, provides a powerful lens for understanding how agents balance exploration and goal-directed behavior in uncertain environments. Here, we propose a new planning framework, that integrates Monte Carlo Tree Search (MCTS) with active inference objectives to systematically reduce epistemic uncertainty while pursuing extrinsic rewards. Our key insight is that MCTS already renowned for its search efficiency can be naturally extended to incorporate free energy minimization by blending expected rewards with information gain. Concretely, the Cross-Entropy Method (CEM) is used to optimize action proposals at the root node, while tree expansions leverage reward modeling alongside intrinsic exploration bonuses. This synergy allows our planner to maintain coherent estimates of value and uncertainty throughout planning, without sacrificing computational tractability. Empirically, we benchmark our planner on a diverse set of continuous control tasks, where it demonstrates performance gains over both standalone CEM and MCTS with random rollouts.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-22T18:45:15Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Mawaba Pascal Dao</name>
+    </author>
+    <author>
+      <name>Adrian M. Peter</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.10425v3</id>
+    <title>Active Inference for Self-Organizing Multi-LLM Systems: A Bayesian Thermodynamic Approach to Adaptation</title>
+    <updated>2025-01-09T22:46:26Z</updated>
+    <link href="https://arxiv.org/abs/2412.10425v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.10425v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper introduces a novel approach to creating adaptive language agents by integrating active inference with large language models (LLMs). While LLMs demonstrate remarkable capabilities, their reliance on static prompts limits adaptation to new information and changing environments. We address this by implementing an active inference framework that acts as a cognitive layer above an LLM-based agent, dynamically adjusting prompts and search strategies through principled information-seeking behavior. Our framework models the environment using three state factors (prompt, search, and information states) with seven observation modalities capturing quality metrics. By framing the agent's learning through the free energy principle, we enable systematic exploration of prompt combinations and search strategies. Experimental results demonstrate the effectiveness of this approach, with the agent developing accurate models of environment dynamics evidenced by emergent structure in observation matrices. Action selection patterns reveal sophisticated exploration-exploitation behavior, transitioning from initial information-gathering to targeted prompt testing. The integration of thermodynamic principles with language model capabilities provides a principled framework for creating robust, adaptable agents, extending active inference beyond traditional low-dimensional control problems to high-dimensional, language-driven environments.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-10T16:34:47Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Rithvik Prakki</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.00748v1</id>
+    <title>Exploring Cognition through Morphological Info-Computational Framework</title>
+    <updated>2024-12-01T09:56:38Z</updated>
+    <link href="https://arxiv.org/abs/2412.00748v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.00748v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Traditionally, cognition has been considered a uniquely human capability involving perception, memory, learning, reasoning, and problem-solving. However, recent research shows that cognition is a fundamental ability shared by all living beings, from single cells to complex organisms. This chapter takes an info-computational approach (ICON), viewing natural structures as information and the processes of change in these structures as computations. It is a relational framework dependent on the perspective of a cognizing observer/cognizer. Informational structures are properties of the material substrate, and when focusing on the behavior of the substrate, we discuss morphological computing (MC). ICON and MC are complementary perspectives for a cognizer. Information and computation are inseparably connected with cognition. This chapter explores research connecting nature as a computational structure for a cognizer, with morphological computation, morphogenesis, agency, extended cognition, and extended evolutionary synthesis, using examples of the free energy principle and active inference. It introduces theoretical and practical approaches challenging traditional computational models of cognition limited to abstract symbol processing, highlighting the computational capacities inherent in the material substrate (embodiment). Understanding the embodiment of cognition through its morphological computational basis is crucial for biology, evolution, intelligence theory, AI, robotics, and other fields.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-01T09:56:38Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Gordana Dodig-Crnkovic</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.14991v1</id>
+    <title>Free Energy Projective Simulation (FEPS): Active inference with interpretability</title>
+    <updated>2024-11-22T15:01:44Z</updated>
+    <link href="https://arxiv.org/abs/2411.14991v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.14991v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the last decade, the free energy principle (FEP) and active inference (AIF) have achieved many successes connecting conceptual models of learning and cognition to mathematical models of perception and action. This effort is driven by a multidisciplinary interest in understanding aspects of self-organizing complex adaptive systems, including elements of agency. Various reinforcement learning (RL) models performing active inference have been proposed and trained on standard RL tasks using deep neural networks. Recent work has focused on improving such agents' performance in complex environments by incorporating the latest machine learning techniques. In this paper, we take an alternative approach. Within the constraints imposed by the FEP and AIF, we attempt to model agents in an interpretable way without deep neural networks by introducing Free Energy Projective Simulation (FEPS). Using internal rewards only, FEPS agents build a representation of their partially observable environments with which they interact. Following AIF, the policy to achieve a given task is derived from this world model by minimizing the expected free energy. Leveraging the interpretability of the model, techniques are introduced to deal with long-term goals and reduce prediction errors caused by erroneous hidden state estimation. We test the FEPS model on two RL environments inspired from behavioral biology: a timed response task and a navigation task in a partially observable grid. Our results show that FEPS agents fully resolve the ambiguity of both environments by appropriately contextualizing their observations based on prediction accuracy only. In addition, they infer optimal policies flexibly for any target observation in the environment.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-22T15:01:44Z</published>
+    <arxiv:comment>26 pages (including 5 pages appendix), 6 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Joséphine Pazem</name>
+    </author>
+    <author>
+      <name>Marius Krumm</name>
+    </author>
+    <author>
+      <name>Alexander Q. Vining</name>
+    </author>
+    <author>
+      <name>Lukas J. Fiderer</name>
+    </author>
+    <author>
+      <name>Hans J. Briegel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.15982v2</id>
+    <title>From Neuronal Packets to Thoughtseeds: A Hierarchical Model of Embodied Cognition in the Global Workspace</title>
+    <updated>2024-10-17T11:42:29Z</updated>
+    <link href="https://arxiv.org/abs/2408.15982v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.15982v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The emergence of cognition requires a framework that bridges evolutionary principles with neurocomputational mechanisms. This paper introduces the novel "thoughtseed" framework, proposing that cognition arises from the dynamic interaction of self-organizing units of embodied knowledge called "thoughtseeds" within the Global Workspace of consciousness. Leveraging foundational concepts from evolutionary theory, neuronal packets, and free energy principle, we propose a hierarchical model of cognitive states, comprising Neuronal Packet Domains (NPDs), Knowledge Domains (KDs), the thoughtseed network, and meta-cognition. This hierarchical interplay, mediated by nested Markov blankets and reciprocal message passing, facilitates the emergence of thoughtseeds as coherent patterns of activity that guide perception, action, and learning. Thoughtseeds, posited as fundamental units of thought, compete for dominance within the Global Workspace, with the dominant thoughtseed shaping conscious experience and guiding behavior. We present a mathematical framework grounded in active inference and dynamical systems theory to model thoughtseed dynamics and their contribution to the unitary nature of consciousness. The thoughtseed framework offers a promising step towards a novel, biologically-grounded model for understanding the organizing principles and emergence of embodied cognition, offering a unified account of cognitive phenomena, with potential applications in understanding consciousness, attention, and decision-making.</summary>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-28T17:51:16Z</published>
+    <arxiv:comment>2nd version. Reduced in size from 88 pages to 48 pages, to focus on the core framework. Items removed: Detailed discussions on Evolutionary Biology, contemplative traditions and computational theories of Mind. Replaced Inner Screen Model with Global Workspace Theory. Mathematical equations have been streamlined and is better organized. preprint arXiv:2408.15982</arxiv:comment>
+    <arxiv:primary_category term="q-bio.NC"/>
+    <author>
+      <name>Prakash Chandra Kavi</name>
+    </author>
+    <author>
+      <name>Gorka Zamora-López</name>
+    </author>
+    <author>
+      <name>Daniel Ari Friedman</name>
+    </author>
+    <arxiv:doi>10.1371/journal.pcbi.1012973</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1371/journal.pcbi.1012973" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.12895v5</id>
+    <title>From self-organizing systems to subjective temporal extension</title>
+    <updated>2025-12-30T15:06:27Z</updated>
+    <link href="https://arxiv.org/abs/2404.12895v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.12895v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The self-simulational theory of temporal extension describes an information-theoretically formalized mechanism by which the width of subjective temporality emerges from the architecture of self-modelling. In this paper, the perspective of the free energy principle will be assumed to cast the emergence of subjective temporal extension from first principles of the physics of self-organization and to formalize subjective temporal extension using information geometry. Using active inference, a deep parametric generative model of temporal inference is simulated, which realizes the described dynamics on a computational level. Two variations of time-perception naturally emerge from the simulated computational model. This concerns the intentional binding effect (i.e., the compression of the temporal interval between voluntarily initiated actions and subsequent sensory consequences) and empirically documented alterations of subjective time experience in deep states of meditative absorption (i.e., in minimal phenomenal experience). Generally, numerous systematic and domain-specific alterations of subjective temporal experience are computationally explained in a unified manner, as enabled by integration with current active inference accounts mapping onto the respective domains. This concerns, next to attentional and central tendency effects, the temporality-modulating role of valence, impulsivity, boredom, flow-states, near death-experiences, and various psychopathologies, amongst others. The self-simulational theory of temporal extension, from the perspective of the free energy principle, explains how the width of the subjective temporal moment emerges and varies from first principles, accounting for why sometimes, subjective time seems to fly, and sometimes, moments feel like eternities; with the computational mechanism being readily deployable synthetically.</summary>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-19T13:58:34Z</published>
+    <arxiv:primary_category term="q-bio.NC"/>
+    <author>
+      <name>Jan Erik Bellingrath</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.19995v2</id>
+    <title>Development of Compositionality and Generalization through Interactive Learning of Language and Action of Robots</title>
+    <updated>2024-07-23T05:21:44Z</updated>
+    <link href="https://arxiv.org/abs/2403.19995v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.19995v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Humans excel at applying learned behavior to unlearned situations. A crucial component of this generalization behavior is our ability to compose/decompose a whole into reusable parts, an attribute known as compositionality. One of the fundamental questions in robotics concerns this characteristic. "How can linguistic compositionality be developed concomitantly with sensorimotor skills through associative learning, particularly when individuals only learn partial linguistic compositions and their corresponding sensorimotor patterns?" To address this question, we propose a brain-inspired neural network model that integrates vision, proprioception, and language into a framework of predictive coding and active inference, based on the free-energy principle. The effectiveness and capabilities of this model were assessed through various simulation experiments conducted with a robot arm. Our results show that generalization in learning to unlearned verb-noun compositions, is significantly enhanced when training variations of task composition are increased. We attribute this to self-organized compositional structures in linguistic latent state space being influenced significantly by sensorimotor learning. Ablation studies show that visual attention and working memory are essential to accurately generate visuo-motor sequences to achieve linguistically represented goals. These insights advance our understanding of mechanisms underlying development of compositionality through interactions of linguistic and sensorimotor experience.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-29T06:22:37Z</published>
+    <arxiv:comment>64 pages, 6 figures, 10 supplementary figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Prasanna Vijayaraghavan</name>
+    </author>
+    <author>
+      <name>Jeffrey Frederic Queisser</name>
+    </author>
+    <author>
+      <name>Sergio Verduzco Flores</name>
+    </author>
+    <author>
+      <name>Jun Tani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2401.12917v1</id>
+    <title>Active Inference as a Model of Agency</title>
+    <updated>2024-01-23T17:09:25Z</updated>
+    <link href="https://arxiv.org/abs/2401.12917v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2401.12917v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Is there a canonical way to think of agency beyond reward maximisation? In this paper, we show that any type of behaviour complying with physically sound assumptions about how macroscopic biological agents interact with the world canonically integrates exploration and exploitation in the sense of minimising risk and ambiguity about states of the world. This description, known as active inference, refines the free energy principle, a popular descriptive framework for action and perception originating in neuroscience. Active inference provides a normative Bayesian framework to simulate and model agency that is widely used in behavioural neuroscience, reinforcement learning (RL) and robotics. The usefulness of active inference for RL is three-fold. \emph{a}) Active inference provides a principled solution to the exploration-exploitation dilemma that usefully simulates biological agency. \emph{b}) It provides an explainable recipe to simulate behaviour, whence behaviour follows as an explainable mixture of exploration and exploitation under a generative world model, and all differences in behaviour are explicit in differences in world model. \emph{c}) This framework is universal in the sense that it is theoretically possible to rewrite any RL algorithm conforming to the descriptive assumptions of active inference as an active inference algorithm. Thus, active inference can be used as a tool to uncover and compare the commitments and assumptions of more specific models of agency.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-01-23T17:09:25Z</published>
+    <arxiv:comment>Accepted in RLDM2022 for the workshop 'RL as a model of agency'</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Lancelot Da Costa</name>
+    </author>
+    <author>
+      <name>Samuel Tenka</name>
+    </author>
+    <author>
+      <name>Dominic Zhao</name>
+    </author>
+    <author>
+      <name>Noor Sajid</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2401.12211v4</id>
+    <title>Active Inference Demonstrated with Artificial Spin Ice</title>
+    <updated>2024-02-27T11:48:49Z</updated>
+    <link href="https://arxiv.org/abs/2401.12211v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2401.12211v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A numerical model of interacting nanomagnetic elements is used to demonstrate active inference with a three dimensional Artificial Spin Ice structure. It is shown that thermal fluctuations can drive this magnetic spin system to evolve under dynamic constraints imposed through interactions with an external environment as predicted by the neurological free energy principle and active inference. The structure is defined by two layers of magnetic nanoelements where one layer is a square Artificial Spin Ice geometry. The other magnetic layer functions as a sensory filter that mediates interaction between the external environment and the hidden Artificial Spin Ice layer. Spin dynamics displayed by the bilayer structure are shown to be well described using a continuous form of a neurological free energy principle that has been previously proposed as a high level description of certain biological neural processes. Numerical simulations demonstrate that this proposed bilayer geometry is able to reproduce theoretical results derived previously for examples of active inference in neurological contexts.</summary>
+    <category term="cond-mat.mes-hall" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.dis-nn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.bio-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-01-22T18:54:14Z</published>
+    <arxiv:comment>28 pages, 7 figures, updated figures</arxiv:comment>
+    <arxiv:primary_category term="cond-mat.mes-hall"/>
+    <author>
+      <name>Robert L. Stamps</name>
+    </author>
+    <author>
+      <name>Rehana Begum Popy</name>
+    </author>
+    <author>
+      <name>Johan van Lierop</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.07547v2</id>
+    <title>Active Inference and Intentional Behaviour</title>
+    <updated>2023-12-16T17:15:36Z</updated>
+    <link href="https://arxiv.org/abs/2312.07547v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.07547v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advances in theoretical biology suggest that basal cognition and sentient behaviour are emergent properties of in vitro cell cultures and neuronal networks, respectively. Such neuronal networks spontaneously learn structured behaviours in the absence of reward or reinforcement. In this paper, we characterise this kind of self-organisation through the lens of the free energy principle, i.e., as self-evidencing. We do this by first discussing the definitions of reactive and sentient behaviour in the setting of active inference, which describes the behaviour of agents that model the consequences of their actions. We then introduce a formal account of intentional behaviour, that describes agents as driven by a preferred endpoint or goal in latent state-spaces. We then investigate these forms of (reactive, sentient, and intentional) behaviour using simulations. First, we simulate the aforementioned in vitro experiments, in which neuronal cultures spontaneously learn to play Pong, by implementing nested, free energy minimising processes. The simulations are then used to deconstruct the ensuing predictive behaviour, leading to the distinction between merely reactive, sentient, and intentional behaviour, with the latter formalised in terms of inductive planning. This distinction is further studied using simple machine learning benchmarks (navigation in a grid world and the Tower of Hanoi problem), that show how quickly and efficiently adaptive behaviour emerges under an inductive form of active inference.</summary>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-06T09:38:35Z</published>
+    <arxiv:comment>33 pages, 9 figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.NC"/>
+    <author>
+      <name>Karl J. Friston</name>
+    </author>
+    <author>
+      <name>Tommaso Salvatori</name>
+    </author>
+    <author>
+      <name>Takuya Isomura</name>
+    </author>
+    <author>
+      <name>Alexander Tschantz</name>
+    </author>
+    <author>
+      <name>Alex Kiefer</name>
+    </author>
+    <author>
+      <name>Tim Verbelen</name>
+    </author>
+    <author>
+      <name>Magnus Koudahl</name>
+    </author>
+    <author>
+      <name>Aswin Paul</name>
+    </author>
+    <author>
+      <name>Thomas Parr</name>
+    </author>
+    <author>
+      <name>Adeel Razi</name>
+    </author>
+    <author>
+      <name>Brett Kagan</name>
+    </author>
+    <author>
+      <name>Christopher L. Buckley</name>
+    </author>
+    <author>
+      <name>Maxwell J. D. Ramstead</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2308.01368v1</id>
+    <title>Empirical Translation Process Research: Past and Possible Future Perspectives</title>
+    <updated>2023-08-02T18:22:49Z</updated>
+    <link href="https://arxiv.org/abs/2308.01368v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2308.01368v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Over the past four decades, efforts have been made to develop and evaluate models for Empirical Translation Process Research (TPR), yet a comprehensive framework remains elusive. This article traces the evolution of empirical TPR within the CRITT TPR-DB tradition and proposes the Free Energy Principle (FEP) and Active Inference (AIF) as a framework for modeling deeply embedded translation processes. It introduces novel approaches for quantifying fundamental concepts of Relevance Theory (relevance, s-mode, i-mode), and establishes their relation to the Monitor Model, framing relevance maximization as a special case of minimizing free energy. FEP/AIF provides a mathematically rigorous foundation that enables modeling of deep temporal architectures in which embedded translation processes unfold on different timelines. This framework opens up exciting prospects for future research in predictive TPR, likely to enrich our comprehension of human translation processes, and making valuable contributions to the wider realm of translation studies and the design of cognitive architectures.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-08-02T18:22:49Z</published>
+    <arxiv:comment>To be published in Translation, Cognition and Behavior: "Translation and cognition in the 21st century: Goals met, goals ahead", John Benjamins</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Michael Carl</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2306.08014v2</id>
+    <title>Realising Synthetic Active Inference Agents, Part I: Epistemic Objectives and Graphical Specification Language</title>
+    <updated>2023-10-16T09:39:16Z</updated>
+    <link href="https://arxiv.org/abs/2306.08014v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.08014v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Free Energy Principle (FEP) is a theoretical framework for describing how (intelligent) systems self-organise into coherent, stable structures by minimising a free energy functional. Active Inference (AIF) is a corollary of the FEP that specifically details how systems that are able to plan for the future (agents) function by minimising particular free energy functionals that incorporate information seeking components. This paper is the first in a series of two where we derive a synthetic version of AIF on free form factor graphs. The present paper focuses on deriving a local version of the free energy functionals used for AIF. This enables us to construct a version of AIF which applies to arbitrary graphical models and interfaces with prior work on message passing algorithms. The resulting messages are derived in our companion paper. We also identify a gap in the graphical notation used for factor graphs. While factor graphs are great at expressing a generative model, they have so far been unable to specify the full optimisation problem including constraints. To solve this problem we develop Constrained Forney-style Factor Graph (CFFG) notation which permits a fully graphical description of variational inference objectives. We then proceed to show how CFFG's can be used to reconstruct prior algorithms for AIF as well as derive new ones. The latter is demonstrated by deriving an algorithm that permits direct policy inference for AIF agents, circumventing a long standing scaling issue that has so far hindered the application of AIF in industrial settings. We demonstrate our algorithm on the classic T-maze task and show that it reproduces the information seeking behaviour that is a hallmark feature of AIF.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-13T11:57:52Z</published>
+    <arxiv:comment>49 pages, 31 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Magnus Koudahl</name>
+    </author>
+    <author>
+      <name>Thijs van de Laar</name>
+    </author>
+    <author>
+      <name>Bert de Vries</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2306.06792v1</id>
+    <title>A Neural Network Implementation for Free Energy Principle</title>
+    <updated>2023-06-11T22:14:21Z</updated>
+    <link href="https://arxiv.org/abs/2306.06792v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.06792v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The free energy principle (FEP), as an encompassing framework and a unified brain theory, has been widely applied to account for various problems in fields such as cognitive science, neuroscience, social interaction, and hermeneutics. As a computational model deeply rooted in math and statistics, FEP posits an optimization problem based on variational Bayes, which is solved either by dynamic programming or expectation maximization in practice. However, there seems to be a bottleneck in extending the FEP to machine learning and implementing such models with neural networks. This paper gives a preliminary attempt at bridging FEP and machine learning, via a classical neural network model, the Helmholtz machine. As a variational machine learning model, the Helmholtz machine is optimized by minimizing its free energy, the same objective as FEP. Although the Helmholtz machine is not temporal, it gives an ideal parallel to the vanilla FEP and the hierarchical model of the brain, under which the active inference and predictive coding could be formulated coherently. Besides a detailed theoretical discussion, the paper also presents a preliminary experiment to validate the hypothesis. By fine-tuning the trained neural network through active inference, the model performance is promoted to accuracy above 99\%. In the meantime, the data distribution is continuously deformed to a salience that conforms to the model representation, as a result of active sampling.</summary>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-11T22:14:21Z</published>
+    <arxiv:comment>12 pages, 3 figures, submitted to the 4th international workshop on active inference</arxiv:comment>
+    <arxiv:primary_category term="cs.NE"/>
+    <author>
+      <name>Jingwei Liu</name>
+    </author>
+  </entry>
+</feed>

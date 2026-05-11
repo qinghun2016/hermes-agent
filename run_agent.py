@@ -5810,6 +5810,27 @@ class AIAgent:
                 if "gpt" in _model_lower or "codex" in _model_lower:
                     stable_parts.append(OPENAI_MODEL_EXECUTION_GUIDANCE)
 
+        # Brain cross-session state: restore from SESSION_BOOT.json on startup
+        import json as _json
+        _brain_boot_path = _hermes_home / "brain" / "session" / "SESSION_BOOT.json"
+        if _brain_boot_path.exists():
+            try:
+                _boot = _json.loads(_brain_boot_path.read_text())
+                if _boot:
+                    _rs = _boot.get("ralph_state", {})
+                    _ps = _boot.get("pipeline_stats", {})
+                    _oi = _boot.get("open_issues", [])
+                    _boot_block = (
+                        f"\n[BRAIN SESSION] Last active: {_boot.get('last_updated','?')} | "
+                        f"Ralph streak={_rs.get('streak','?')} last={_rs.get('last_run','?')} | "
+                        f"Pipeline pending={_ps.get('pending','?')} done={_ps.get('done','?')} | "
+                        f"Open issues: {len(_oi)} — "
+                        + " | ".join(f"{i.get('issue','?')}" for i in _oi[:3])
+                    )
+                    prompt_parts.append(_boot_block)
+            except Exception:
+                pass
+
         has_skills_tools = any(name in self.valid_tool_names for name in ['skills_list', 'skill_view', 'skill_manage'])
         if has_skills_tools:
             avail_toolsets = {

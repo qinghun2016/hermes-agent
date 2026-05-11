@@ -3261,6 +3261,43 @@ def run_gateway(verbose: int = 0, quiet: bool = False, replace: bool = False):
     _exit_diag("gateway.exit_clean")
 
 
+def run_gateway_background(verbose: int = 0, quiet: bool = False, replace: bool = False):
+    """Spawn the gateway as a detached subprocess (non-blocking).
+
+    Use this instead of run_gateway() when called from within an already-running
+    CLI that has an active event loop — asyncio.run() would block the caller's
+    event loop and freeze the CLI.
+
+    Args:
+        verbose: Stderr log verbosity count (0=WARNING, 1=INFO, 2+=DEBUG).
+        quiet: Suppress all stderr output.
+        replace: If True, kill any existing gateway instance before starting.
+    """
+    hermes_bin = sys.executable
+    args = [hermes_bin, "-m", "gateway.run", "--replace" if replace else "--replace"]
+    if quiet:
+        args.append("--quiet")
+    elif verbose > 0:
+        args.append("-" + "v" * verbose)
+
+    log_dir = get_hermes_home() / "logs"
+    log_dir.mkdir(parents=True, exist_ok=True)
+    stdout_file = log_dir / "gateway.log"
+
+    # Daemonize: start_new_session=True detaches from terminal (SID becomes new session).
+    # Redirect stdout/stderr to a log file so output is captured, not lost.
+    with open(stdout_file, "a") as fh:
+        fh.write(f"\n--- gateway background start ({asyncio.get_event_loop().time():.0f}) ---\n")
+    subprocess.Popen(
+        args,
+        stdout=open(stdout_file, "a"),
+        stderr=subprocess.STDOUT,
+        stdin=subprocess.DEVNULL,
+        start_new_session=True,
+        cwd=str(PROJECT_ROOT),
+    )
+
+
 # =============================================================================
 # Gateway Setup (Interactive Messaging Platform Configuration)
 # =============================================================================
@@ -5236,7 +5273,7 @@ def _gateway_command_inner(args):
                 else:
                     run_gateway(verbose=0)
             else:
-                run_gateway(verbose=0)
+                run_gateway_background(verbose=0)
             return
         
         if supports_systemd_services() and (get_systemd_unit_path(system=False).exists() or get_systemd_unit_path(system=True).exists()):
@@ -5295,7 +5332,7 @@ def _gateway_command_inner(args):
 
             # Start fresh
             print("Starting gateway...")
-            run_gateway(verbose=0)
+            run_gateway_background(verbose=0)
     
     elif subcmd == "status":
         deep = getattr(args, 'deep', False)
